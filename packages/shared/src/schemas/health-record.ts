@@ -30,7 +30,7 @@ export const healthRecordSchema = z.object({
   sourceDevice: z.string(),
   sourceType: z.string(),
   importId: z.string(),
-  metadata: z.record(z.unknown()).optional(),
+  metadata: z.record(z.string(), z.unknown()).optional(),
 });
 
 export const dailySummarySchema = z.object({

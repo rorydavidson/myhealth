@@ -9,51 +9,30 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SignUpRouteImport } from './routes/sign-up'
-import { Route as PrivacyRouteImport } from './routes/privacy'
-import { Route as LoginRouteImport } from './routes/login'
-import { Route as HelpRouteImport } from './routes/help'
-import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
-import { Route as AdminRouteImport } from './routes/admin'
 import { Route as AppRouteImport } from './routes/_app'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
+import { Route as HelpRouteImport } from './routes/help'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as SignUpRouteImport } from './routes/sign-up'
 import { Route as AppIndexRouteImport } from './routes/_app/index'
-import { Route as WhoopCallbackRouteImport } from './routes/whoop.callback'
-import { Route as AuthNewUserRouteImport } from './routes/auth.new-user'
-import { Route as AuthCallbackRouteImport } from './routes/auth.callback'
-import { Route as AppWorkoutsRouteImport } from './routes/_app/workouts'
-import { Route as AppTrendsRouteImport } from './routes/_app/trends'
-import { Route as AppSettingsRouteImport } from './routes/_app/settings'
-import { Route as AppPatientSummaryRouteImport } from './routes/_app/patient-summary'
-import { Route as AppMedicationsRouteImport } from './routes/_app/medications'
-import { Route as AppLabResultsRouteImport } from './routes/_app/lab-results'
-import { Route as AppInsightsRouteImport } from './routes/_app/insights'
-import { Route as AppImportRouteImport } from './routes/_app/import'
-import { Route as AppConditionsRouteImport } from './routes/_app/conditions'
 import { Route as AppAllergiesRouteImport } from './routes/_app/allergies'
+import { Route as AppConditionsRouteImport } from './routes/_app/conditions'
+import { Route as AppImportRouteImport } from './routes/_app/import'
+import { Route as AppInsightsRouteImport } from './routes/_app/insights'
+import { Route as AppLabResultsRouteImport } from './routes/_app/lab-results'
+import { Route as AppMedicationsRouteImport } from './routes/_app/medications'
+import { Route as AppPatientSummaryRouteImport } from './routes/_app/patient-summary'
+import { Route as AppSettingsRouteImport } from './routes/_app/settings'
+import { Route as AppTrendsRouteImport } from './routes/_app/trends'
+import { Route as AppWorkoutsRouteImport } from './routes/_app/workouts'
+import { Route as AuthCallbackRouteImport } from './routes/auth.callback'
+import { Route as AuthNewUserRouteImport } from './routes/auth.new-user'
+import { Route as WhoopCallbackRouteImport } from './routes/whoop.callback'
 
-const SignUpRoute = SignUpRouteImport.update({
-  id: '/sign-up',
-  path: '/sign-up',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrivacyRoute = PrivacyRouteImport.update({
-  id: '/privacy',
-  path: '/privacy',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LoginRoute = LoginRouteImport.update({
-  id: '/login',
-  path: '/login',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const HelpRoute = HelpRouteImport.update({
-  id: '/help',
-  path: '/help',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
-  id: '/forgot-password',
-  path: '/forgot-password',
+const AppRoute = AppRouteImport.update({
+  id: '/_app',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminRoute = AdminRouteImport.update({
@@ -61,8 +40,29 @@ const AdminRoute = AdminRouteImport.update({
   path: '/admin',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AppRoute = AppRouteImport.update({
-  id: '/_app',
+const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
+  id: '/forgot-password',
+  path: '/forgot-password',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HelpRoute = HelpRouteImport.update({
+  id: '/help',
+  path: '/help',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SignUpRoute = SignUpRouteImport.update({
+  id: '/sign-up',
+  path: '/sign-up',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AppIndexRoute = AppIndexRouteImport.update({
@@ -70,59 +70,9 @@ const AppIndexRoute = AppIndexRouteImport.update({
   path: '/',
   getParentRoute: () => AppRoute,
 } as any)
-const WhoopCallbackRoute = WhoopCallbackRouteImport.update({
-  id: '/whoop/callback',
-  path: '/whoop/callback',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthNewUserRoute = AuthNewUserRouteImport.update({
-  id: '/auth/new-user',
-  path: '/auth/new-user',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthCallbackRoute = AuthCallbackRouteImport.update({
-  id: '/auth/callback',
-  path: '/auth/callback',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AppWorkoutsRoute = AppWorkoutsRouteImport.update({
-  id: '/workouts',
-  path: '/workouts',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppTrendsRoute = AppTrendsRouteImport.update({
-  id: '/trends',
-  path: '/trends',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppSettingsRoute = AppSettingsRouteImport.update({
-  id: '/settings',
-  path: '/settings',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppPatientSummaryRoute = AppPatientSummaryRouteImport.update({
-  id: '/patient-summary',
-  path: '/patient-summary',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppMedicationsRoute = AppMedicationsRouteImport.update({
-  id: '/medications',
-  path: '/medications',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppLabResultsRoute = AppLabResultsRouteImport.update({
-  id: '/lab-results',
-  path: '/lab-results',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppInsightsRoute = AppInsightsRouteImport.update({
-  id: '/insights',
-  path: '/insights',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppImportRoute = AppImportRouteImport.update({
-  id: '/import',
-  path: '/import',
+const AppAllergiesRoute = AppAllergiesRouteImport.update({
+  id: '/allergies',
+  path: '/allergies',
   getParentRoute: () => AppRoute,
 } as any)
 const AppConditionsRoute = AppConditionsRouteImport.update({
@@ -130,10 +80,60 @@ const AppConditionsRoute = AppConditionsRouteImport.update({
   path: '/conditions',
   getParentRoute: () => AppRoute,
 } as any)
-const AppAllergiesRoute = AppAllergiesRouteImport.update({
-  id: '/allergies',
-  path: '/allergies',
+const AppImportRoute = AppImportRouteImport.update({
+  id: '/import',
+  path: '/import',
   getParentRoute: () => AppRoute,
+} as any)
+const AppInsightsRoute = AppInsightsRouteImport.update({
+  id: '/insights',
+  path: '/insights',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppLabResultsRoute = AppLabResultsRouteImport.update({
+  id: '/lab-results',
+  path: '/lab-results',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppMedicationsRoute = AppMedicationsRouteImport.update({
+  id: '/medications',
+  path: '/medications',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppPatientSummaryRoute = AppPatientSummaryRouteImport.update({
+  id: '/patient-summary',
+  path: '/patient-summary',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppSettingsRoute = AppSettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppTrendsRoute = AppTrendsRouteImport.update({
+  id: '/trends',
+  path: '/trends',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppWorkoutsRoute = AppWorkoutsRouteImport.update({
+  id: '/workouts',
+  path: '/workouts',
+  getParentRoute: () => AppRoute,
+} as any)
+const AuthCallbackRoute = AuthCallbackRouteImport.update({
+  id: '/auth/callback',
+  path: '/auth/callback',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthNewUserRoute = AuthNewUserRouteImport.update({
+  id: '/auth/new-user',
+  path: '/auth/new-user',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WhoopCallbackRoute = WhoopCallbackRouteImport.update({
+  id: '/whoop/callback',
+  path: '/whoop/callback',
+  getParentRoute: () => rootRouteImport,
 } as any)
 
 export interface FileRoutesByFullPath {
@@ -289,39 +289,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/sign-up': {
-      id: '/sign-up'
-      path: '/sign-up'
-      fullPath: '/sign-up'
-      preLoaderRoute: typeof SignUpRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/privacy': {
-      id: '/privacy'
-      path: '/privacy'
-      fullPath: '/privacy'
-      preLoaderRoute: typeof PrivacyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/login': {
-      id: '/login'
-      path: '/login'
-      fullPath: '/login'
-      preLoaderRoute: typeof LoginRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/help': {
-      id: '/help'
-      path: '/help'
-      fullPath: '/help'
-      preLoaderRoute: typeof HelpRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/forgot-password': {
-      id: '/forgot-password'
-      path: '/forgot-password'
-      fullPath: '/forgot-password'
-      preLoaderRoute: typeof ForgotPasswordRouteImport
+    '/_app': {
+      id: '/_app'
+      path: ''
+      fullPath: '/'
+      preLoaderRoute: typeof AppRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin': {
@@ -331,11 +303,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/_app': {
-      id: '/_app'
-      path: ''
-      fullPath: '/'
-      preLoaderRoute: typeof AppRouteImport
+    '/forgot-password': {
+      id: '/forgot-password'
+      path: '/forgot-password'
+      fullPath: '/forgot-password'
+      preLoaderRoute: typeof ForgotPasswordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/help': {
+      id: '/help'
+      path: '/help'
+      fullPath: '/help'
+      preLoaderRoute: typeof HelpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sign-up': {
+      id: '/sign-up'
+      path: '/sign-up'
+      fullPath: '/sign-up'
+      preLoaderRoute: typeof SignUpRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_app/': {
@@ -345,81 +345,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppIndexRouteImport
       parentRoute: typeof AppRoute
     }
-    '/whoop/callback': {
-      id: '/whoop/callback'
-      path: '/whoop/callback'
-      fullPath: '/whoop/callback'
-      preLoaderRoute: typeof WhoopCallbackRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth/new-user': {
-      id: '/auth/new-user'
-      path: '/auth/new-user'
-      fullPath: '/auth/new-user'
-      preLoaderRoute: typeof AuthNewUserRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth/callback': {
-      id: '/auth/callback'
-      path: '/auth/callback'
-      fullPath: '/auth/callback'
-      preLoaderRoute: typeof AuthCallbackRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/_app/workouts': {
-      id: '/_app/workouts'
-      path: '/workouts'
-      fullPath: '/workouts'
-      preLoaderRoute: typeof AppWorkoutsRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/trends': {
-      id: '/_app/trends'
-      path: '/trends'
-      fullPath: '/trends'
-      preLoaderRoute: typeof AppTrendsRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/settings': {
-      id: '/_app/settings'
-      path: '/settings'
-      fullPath: '/settings'
-      preLoaderRoute: typeof AppSettingsRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/patient-summary': {
-      id: '/_app/patient-summary'
-      path: '/patient-summary'
-      fullPath: '/patient-summary'
-      preLoaderRoute: typeof AppPatientSummaryRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/medications': {
-      id: '/_app/medications'
-      path: '/medications'
-      fullPath: '/medications'
-      preLoaderRoute: typeof AppMedicationsRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/lab-results': {
-      id: '/_app/lab-results'
-      path: '/lab-results'
-      fullPath: '/lab-results'
-      preLoaderRoute: typeof AppLabResultsRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/insights': {
-      id: '/_app/insights'
-      path: '/insights'
-      fullPath: '/insights'
-      preLoaderRoute: typeof AppInsightsRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/import': {
-      id: '/_app/import'
-      path: '/import'
-      fullPath: '/import'
-      preLoaderRoute: typeof AppImportRouteImport
+    '/_app/allergies': {
+      id: '/_app/allergies'
+      path: '/allergies'
+      fullPath: '/allergies'
+      preLoaderRoute: typeof AppAllergiesRouteImport
       parentRoute: typeof AppRoute
     }
     '/_app/conditions': {
@@ -429,12 +359,82 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppConditionsRouteImport
       parentRoute: typeof AppRoute
     }
-    '/_app/allergies': {
-      id: '/_app/allergies'
-      path: '/allergies'
-      fullPath: '/allergies'
-      preLoaderRoute: typeof AppAllergiesRouteImport
+    '/_app/import': {
+      id: '/_app/import'
+      path: '/import'
+      fullPath: '/import'
+      preLoaderRoute: typeof AppImportRouteImport
       parentRoute: typeof AppRoute
+    }
+    '/_app/insights': {
+      id: '/_app/insights'
+      path: '/insights'
+      fullPath: '/insights'
+      preLoaderRoute: typeof AppInsightsRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/lab-results': {
+      id: '/_app/lab-results'
+      path: '/lab-results'
+      fullPath: '/lab-results'
+      preLoaderRoute: typeof AppLabResultsRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/medications': {
+      id: '/_app/medications'
+      path: '/medications'
+      fullPath: '/medications'
+      preLoaderRoute: typeof AppMedicationsRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/patient-summary': {
+      id: '/_app/patient-summary'
+      path: '/patient-summary'
+      fullPath: '/patient-summary'
+      preLoaderRoute: typeof AppPatientSummaryRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/settings': {
+      id: '/_app/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof AppSettingsRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/trends': {
+      id: '/_app/trends'
+      path: '/trends'
+      fullPath: '/trends'
+      preLoaderRoute: typeof AppTrendsRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/workouts': {
+      id: '/_app/workouts'
+      path: '/workouts'
+      fullPath: '/workouts'
+      preLoaderRoute: typeof AppWorkoutsRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/auth/callback': {
+      id: '/auth/callback'
+      path: '/auth/callback'
+      fullPath: '/auth/callback'
+      preLoaderRoute: typeof AuthCallbackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth/new-user': {
+      id: '/auth/new-user'
+      path: '/auth/new-user'
+      fullPath: '/auth/new-user'
+      preLoaderRoute: typeof AuthNewUserRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/whoop/callback': {
+      id: '/whoop/callback'
+      path: '/whoop/callback'
+      fullPath: '/whoop/callback'
+      preLoaderRoute: typeof WhoopCallbackRouteImport
+      parentRoute: typeof rootRouteImport
     }
   }
 }
