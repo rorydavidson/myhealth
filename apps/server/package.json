@@ -25,10 +25,10 @@
     "@health-app/shared": "workspace:*",
     "better-auth": "^1",
     "dotenv": "^17.3.1",
-    "drizzle-orm": "^0.45.1",
+    "drizzle-orm": "^0.45.2",
     "fastify": "^5",
     "resend": "^6.9.3",
-    "zod": "^3.24"
+    "zod": "^4.6"
   },
   "devDependencies": {
     "@types/node": "^22",
